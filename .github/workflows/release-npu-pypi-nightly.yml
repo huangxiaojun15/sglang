@@ -35,13 +35,16 @@ jobs:
             wheel build
 
       - name: Build NPU wheel
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+          SGLANG_BUILD_RUST_EXTS: "none"
         run: |
-          # 按脚本实际路径调整
-          bash scripts/release/build_npu_whl.sh ./dist_npu
+          cp python/pyproject_npu.toml python/pyproject.toml
+          python -m build --wheel --no-isolation --outdir /tmp python
 
       - name: Upload wheel artifact
         uses: actions/upload-artifact@v4
         with:
           name: nightly-wheel-npu
-          path: dist_npu/*.whl
+          path: /tmp/*.whl
           retention-days: 7
