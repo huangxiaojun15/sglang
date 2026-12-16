@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "setuptools-scm>=8.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "sglang"
+name = "sglang-npu-test"
 dynamic = ["version"]
 description = "SGLang is a fast serving framework for large language models and vision language models."
 readme = "README.md"
@@ -120,8 +120,8 @@ test = [
 
 # https://docs.sglang.io/platforms/ascend_npu.html
 srt_npu = []
-all_npu = ["sglang[diffusion]"]
-dev_npu = ["sglang[all_npu]", "sglang[test]"]
+all_npu = ["sglang-npu-test[diffusion]"]
+dev_npu = ["sglang-npu-test[all_npu]", "sglang-npu-test[test]"]
 
 [project.urls]
 "Homepage" = "https://github.com/sgl-project/sglang"
