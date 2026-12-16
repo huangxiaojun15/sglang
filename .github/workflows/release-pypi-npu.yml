@@ -58,8 +58,8 @@ jobs:
         with:
           access_key: ${{ secrets.ACCESSKEY }}
           secret_key: ${{ secrets.SECRETACCESSKEY }}
-          region: cn-southwest-2
-          bucket_name: sglang-npu
+          region: cn-north-4
+          bucket_name: ascend-triton-open
           local_file_path: dist/
           obs_file_path: pypi/packages/ascend/repos/pypi/nightly/
           operation_type: upload
