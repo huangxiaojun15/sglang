@@ -54,7 +54,7 @@ jobs:
           retention-days: 7
 
       - name: Upload Wheel to OBS
-        uses: huaweicloud/obs-helper@v1.4.0
+        uses: huaweicloud/obs-helper@v1.0.1
         with:
           access_key: ${{ secrets.ACCESSKEY }}
           secret_key: ${{ secrets.SECRETACCESSKEY }}
