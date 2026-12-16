@@ -60,6 +60,6 @@ jobs:
           secret_key: ${{ secrets.SECRETACCESSKEY }}
           region: cn-north-4
           bucket_name: ascend-triton-open
-          local_file_path: dist/
-          obs_file_path: pypi/packages/ascend/repos/pypi/nightly/
+          local_file_path: /tmp
+          obs_file_path: sglang/pypi/packages/
           operation_type: upload
